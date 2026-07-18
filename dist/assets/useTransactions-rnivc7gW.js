@@ -1,0 +1,1 @@
+import{l as t,F as a}from"./index-BW6pAKQn.js";function r(n={}){const s=t(()=>a.query(n),[JSON.stringify(n)]);return{transactions:s??[],isLoading:s===void 0}}function e(n=5){const s=t(()=>a.getAll().then(i=>i.slice(0,n)),[n]);return{transactions:s??[],isLoading:s===void 0}}export{r as a,e as u};
