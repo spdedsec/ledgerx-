@@ -1,0 +1,67 @@
+import {
+  UtensilsCrossed,
+  Plane,
+  ShoppingBag,
+  HeartPulse,
+  Home,
+  Banknote,
+  Receipt,
+  Clapperboard,
+  GraduationCap,
+  TrendingUp,
+  Fuel,
+  RefreshCcw,
+  MoreHorizontal,
+  Coffee,
+  Car,
+  Gift,
+  Baby,
+  Dumbbell,
+  Wifi,
+  Phone,
+  PawPrint,
+  Shirt,
+  Wrench,
+  Briefcase,
+  Landmark,
+  PiggyBank,
+  Tag,
+  type LucideProps,
+} from 'lucide-react';
+import type { ComponentType } from 'react';
+
+export const ICON_MAP: Record<string, ComponentType<LucideProps>> = {
+  UtensilsCrossed,
+  Plane,
+  ShoppingBag,
+  HeartPulse,
+  Home,
+  Banknote,
+  Receipt,
+  Clapperboard,
+  GraduationCap,
+  TrendingUp,
+  Fuel,
+  RefreshCcw,
+  MoreHorizontal,
+  Coffee,
+  Car,
+  Gift,
+  Baby,
+  Dumbbell,
+  Wifi,
+  Phone,
+  PawPrint,
+  Shirt,
+  Wrench,
+  Briefcase,
+  Landmark,
+  PiggyBank,
+  Tag,
+};
+
+export const ICON_NAMES = Object.keys(ICON_MAP);
+
+export function resolveIcon(name: string): ComponentType<LucideProps> {
+  return ICON_MAP[name] ?? Tag;
+}
